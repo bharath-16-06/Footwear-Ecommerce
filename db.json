@@ -1,0 +1,252 @@
+{
+  "users": [
+    {
+      "name": "kavin",
+      "email": "bharathari1302@gmail.com",
+      "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+      "id": "FwOKA8MJ9bM"
+    },
+    {
+      "name": "Bharath S",
+      "email": "sbharths@gmail.com",
+      "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "id": "Jq40iR3aSPg"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Sneakers",
+      "price": 1299,
+      "category": "Men",
+      "image": "/images/shoe1.jpg",
+      "description": "Comfortable sneakers suitable for everyday use."
+    },
+    {
+      "id": "2",
+      "name": "Women's Running Shoes",
+      "price": 1999,
+      "category": "Women",
+      "image": "/images/shoe2.jpg",
+      "description": "Lightweight and comfortable running shoes."
+    },
+    {
+      "id": "3",
+      "name": "Sports Running Shoes",
+      "price": 2499,
+      "category": "Sports",
+      "image": "/images/shoe3.jpg",
+      "description": "Designed for running and sports activities."
+    },
+    {
+      "id": "4",
+      "name": "Casual White Sneakers",
+      "price": 1299,
+      "category": "Casual",
+      "image": "/images/shoe4.jpg",
+      "description": "Stylish white sneakers for casual occasions."
+    },
+    {
+      "id": "5",
+      "name": "Men's Formal Shoes",
+      "price": 1799,
+      "category": "Men",
+      "image": "/images/shoe5.jpg",
+      "description": "Elegant formal shoes for professional occasions."
+    },
+    {
+      "id": "6",
+      "name": "Women's Casual Shoes",
+      "price": 1199,
+      "category": "Women",
+      "image": "/images/shoe6.jpg",
+      "description": "Trendy and comfortable casual footwear."
+    },
+    {
+      "name": "Brown Leather Loafers",
+      "price": 1899,
+      "category": "Men",
+      "image": "/images/shoe7.jpg",
+      "description": "Stylish leather loafers suitable for formal and casual occasions.",
+      "legacyId": "1798611311744",
+      "id": "Sqd_Att-z-Y"
+    },
+    {
+      "name": "Black Ballet Flats",
+      "price": 999,
+      "category": "Women",
+      "image": "/images/shoe8.jpg",
+      "description": "Elegant flat shoes designed for everyday comfort.",
+      "legacyId": "1798611373969",
+      "id": "5h-3FYGWi8Y"
+    },
+    {
+      "name": "Green Trail Running Shoes",
+      "price": 2799,
+      "category": "Sports",
+      "image": "/images/shoe9.jpg",
+      "description": "Durable sports shoes designed for outdoor activities.",
+      "legacyId": "1798611420193",
+      "id": "zMqkhK3fQNM"
+    },
+    {
+      "name": "Navy Canvas Sneakers",
+      "price": 1299,
+      "category": "Casual",
+      "image": "/images/shoe10.jpg",
+      "description": "Lightweight canvas sneakers for daily casual wear.",
+      "legacyId": "1798611462777",
+      "id": "em-v5eIZ0_M"
+    },
+    {
+      "name": "Tan Ankle Boots",
+      "price": 2499,
+      "category": "Men",
+      "image": "/images/shoe11.jpg",
+      "description": "Stylish lace-up boots with a sturdy sole.",
+      "legacyId": "1798611501406",
+      "id": "ZHcxZ_b1_gA"
+    },
+    {
+      "name": "Red Athletic Training Shoes",
+      "price": 2199,
+      "category": "Sports",
+      "image": "/images/shoe12.jpg",
+      "description": "Comfortable athletic footwear for workouts and training.",
+      "legacyId": "1798611548775",
+      "id": "gPKvAAIIgDQ"
+    },
+    {
+      "name": "Grey Slip-On Shoes",
+      "price": 1099,
+      "category": "Casual",
+      "image": "/images/shoe13.jpg",
+      "description": "Easy-to-wear slip-on shoes for everyday activities.",
+      "legacyId": "1798611585844",
+      "id": "RxR5DphS5io"
+    },
+    {
+      "name": "Black Oxford Shoes",
+      "price": 2299,
+      "category": "Men",
+      "image": "/images/shoe14.jpg",
+      "description": "Classic lace-up formal shoes with a polished finish.",
+      "legacyId": "1798611632562",
+      "id": "hJlkshF4KWw"
+    },
+    {
+      "name": "Beige Flat Sandals",
+      "price": 899,
+      "category": "Women",
+      "image": "/images/shoe15.jpg",
+      "description": "Comfortable open-toe sandals for everyday wear.",
+      "legacyId": "1798611681582",
+      "id": "oVs_5FXXyBo"
+    },
+    {
+      "name": "Yellow Casual Sneakers",
+      "price": 1399,
+      "category": "Casual",
+      "image": "/images/shoe16.jpg",
+      "description": "Bright and stylish sneakers for casual outfits.",
+      "legacyId": "1798611729783",
+      "id": "Mr6-YlD-J6w"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Men"
+    },
+    {
+      "id": "2",
+      "name": "Women"
+    },
+    {
+      "id": "3",
+      "name": "Sports"
+    },
+    {
+      "id": "4",
+      "name": "Casual"
+    },
+    {
+      "name": "Hiking Shoes",
+      "id": "HEk516wBbdU"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "Jq40iR3aSPg",
+      "customerName": "Bharath S",
+      "email": "sbharths@gmail.com",
+      "address": "thenkeeranur",
+      "phone": "9376153875",
+      "items": [
+        {
+          "name": "Red Athletic Training Shoes",
+          "price": 2199,
+          "category": "Sports",
+          "image": "/images/shoe12.jpg",
+          "description": "Comfortable athletic footwear for workouts and training.",
+          "id": 1798611548775,
+          "size": "9",
+          "quantity": 1
+        },
+        {
+          "name": "Tan Ankle Boots",
+          "price": 2499,
+          "category": "Men",
+          "image": "/images/shoe11.jpg",
+          "description": "Stylish lace-up boots with a sturdy sole.",
+          "id": 1798611501406,
+          "size": "9",
+          "quantity": 1
+        }
+      ],
+      "total": 4698,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "date": "2026-12-30T06:50:09.419Z",
+      "id": "bgTbjwwveyg"
+    },
+    {
+      "userId": "Jq40iR3aSPg",
+      "customerName": "Bharath S",
+      "email": "sbharths@gmail.com",
+      "address": "thenkeeranur",
+      "phone": "8638745297",
+      "items": [
+        {
+          "name": "Red Athletic Training Shoes",
+          "price": 2199,
+          "category": "Sports",
+          "image": "/images/shoe12.jpg",
+          "description": "Comfortable athletic footwear for workouts and training.",
+          "legacyId": "1798611548775",
+          "id": "gPKvAAIIgDQ",
+          "size": "9",
+          "quantity": 1
+        },
+        {
+          "name": "Tan Ankle Boots",
+          "price": 2499,
+          "category": "Men",
+          "image": "/images/shoe11.jpg",
+          "description": "Stylish lace-up boots with a sturdy sole.",
+          "legacyId": "1798611501406",
+          "id": "ZHcxZ_b1_gA",
+          "size": "9",
+          "quantity": 1
+        }
+      ],
+      "total": 4698,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "date": "2026-12-30T08:35:57.760Z",
+      "id": "ZLS4E_sX4sg"
+    }
+  ],
+  "contacts": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
